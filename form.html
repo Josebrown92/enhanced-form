@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APPLICATION FORM</title>
+    <meta name="description" content="A comprehensive application form with various input fields and validation.">
+    <link rel="return back" href="enhanced-form.html">
+</head>
+<body>
+    <!-- Centering using a table -->
+   <table align="center" border="10" cellpadding="10" cellspacing="10" width="50%" height="500">    
+         <td>
+            <!--the actual form-->
+            <form action="#" method="post">
+               <h2 style="text-align: center;">APPLICATION FORM</h2>
+                <p>Please fill out the form below to register for the course.</p>
+                <!--users name-->
+               <label for="name">Full Name:</label><br>
+               <input type="text" id="name" autocomplete="name" name="name" required><br><br>
+               <!--user's username-->
+               <label for="username">Username:</label><br>
+               <input type="text" id="username" name="username" readonly><br><br>
+
+               <!--users email-->
+               <label for="email">Email:</label><br>
+               <input type="email" id="email" autocomplete="email" name="email" required><br><br>
+                <!--users gender-->
+               <label for="GENDER">GENDER</label><br>
+
+               <input type="radio" name="gender" id="GENDER" value>
+               <label for="male">MALE; </label><br>
+
+               <input type="radio" name="gender" id="GENDER" value>
+               <label for="female">FEMALE; </label><br>
+
+                <input type="radio" name="gender" id="gender" value>
+                <label for="other">OTHER; </label><br><br>
+                <!--users date of birth-->
+                <label for="DOB">Date Of Birth: </label>
+                <input type="date" id="DOB" min="2005-3-2" max="2025-7-4" name="DOB" required><br><br>
+                <!--users address-->
+                <label for="Address">ADDRESS:</label>
+                <input type="text" id="Address" name="Address" required><br><br>
+                 <!--users country code and phone number-->
+                <label for="country_code">select country code</label><br>
+                <select id="country_code" name="country_code" required>
+                    <option value="">--Select--</option>
+                    <option value="254">Kenya (+254)</option>
+                    <option value="256">Uganda (+256)</option>
+                    <option value="255">Tanzania (+255)</option>
+                    <option value="254">Rwanda (+250)</option>
+                </select><br><br>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" pattern="[0-9]{9}" title="Enter a 9-digit phone number" name="phone" required><br><br>
+              
+                <!--users course selection-->
+               <label for="course">Course:</label><br>
+               <select id="course" name="course" required>
+                  <option value="">--Select--</option>
+                  <option value="ai">AI Upskilling</option>
+                  <option value="web">Web Development</option>
+               </select><br><br>
+                <!--users password creation and confirmation-->
+               <label for="password">CREATE PASSWORD:</label><br>
+                <input type="password" minlength="3" maxlength="15" id="password" name="password" required><br><br>
+
+                <label for="confirm_password">CONFIRM PASSWORD:</label><br>
+                <input type="password" id="confirm_password" name="confirm_password" required><br><br>
+                <!--users agreement to terms and conditions-->
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions</label><br><br>
+               
+                <!--users feedback section-->
+                <label for="comments" min>FEEDBACK</label>
+                <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter your feedback here..."></textarea><br><br>
+
+                <!--submit button-->
+                <div align="right">
+                    <input type="submit" value="Register">
+                </div>
+                <!--button to go back to the previous page-->
+               <a href="enhanced-form.html">GO BACK</a>
+            </form>
+         </td>
+      </tr>
+
+   </table>
+</body>
+</html>
